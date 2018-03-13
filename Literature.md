@@ -1,3 +1,4 @@
+# Publications
 1. Zeiler, M. D., Krishnan, D., Taylor, G. W. & Fergus, R. Deconvolutional Networks. at <http://www.matthewzeiler.com/wp-content/uploads/2017/07/cvpr2010.pdf>
 2. Bach, S. et al. On Pixel-Wise Explanations for Non-Linear Classifier Decisions by Layer-Wise Relevance Propagation. PLoS One 10, e0130140 (2015).
 3. Selvaraju, R. R. et al. Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization. at <http://gradcam.cloudcv.org>
@@ -20,3 +21,25 @@
 20. Szegedy, C. et al. Intriguing properties of neural networks. (2013). at <http://arxiv.org/abs/1312.6199>
 21. Girshick, R., Donahue, J., Darrell, T. & Malik, J. Rich feature hierarchies for accurate object detection and semantic segmentation. (2013). at <http://arxiv.org/abs/1311.2524>
 22. How neural networks build up their understanding of images: <https://distill.pub/2017/feature-visualization/>
+
+# Weblinks
+* https://medium.com/@hint_fm/design-and-redesign-4ab77206cf9
+* http://cs231n.stanford.edu/
+* https://bcourses.berkeley.edu/courses/1453965
+* http://lvdmaaten.github.io/tsne/
+* http://scs.ryerson.ca/~aharley/vis/
+* https://docs.google.com/presentation/d/1a-3bQwuc2Fjc1g8QeK6UuDzZOR1j1wvyWOxEyVWnxUc/edit#slide=id.g18174e0a77_0_1002
+* https://github.com/jcjohnson/fast-neural-style
+* https://icmlviz.github.io/reference/
+* http://www.pinchofintelligence.com/simple-introduction-to-tensorboard-embedding-visualisation/
+* https://blog.keras.io/how-convolutional-neural-networks-see-the-world.html
+* https://hackernoon.com/visualizing-parts-of-convolutional-neural-networks-using-keras-and-cats-5cc01b214e59
+* http://yosinski.com/deepvis
+* http://scs.ryerson.ca/~aharley/vis/conv/
+* https://icmlviz.github.io/
+* https://distill.pub/2016/misread-tsne/
+* https://github.com/Evolving-AI-Lab/synthesizing
+* https://cs.stanford.edu/people/karpathy/convnetjs/  
+* https://pair-code.github.io/deeplearnjs/demos/imagenet/imagenet-demo.html  
+* https://github.com/PAIR-code/saliency
+* https://github.com/InFoCusp/tf_cnnvis (visualizations for TensorFlow with static tensorboard integration)
